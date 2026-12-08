@@ -7,3 +7,4 @@ series = pd.Series(calories)
 print(series[series >= 2000])
 
 print(series)
+
